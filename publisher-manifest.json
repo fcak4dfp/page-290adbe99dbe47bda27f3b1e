@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "c69121cf7a039998925b789e",
+  "owner": "fcak4dfp",
+  "repo": "page-290adbe99dbe47bda27f3b1e",
+  "title": "accecca",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "290adbe99dbe47bda27f3b1e",
+      "a": "accecca",
+      "b": "机场官网线路发布页",
+      "entity": "accecca",
+      "brand": "accecca",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "f1cc0d967d983d2c8628437e5f4de2cfd3fbe4aaf2ff5eca6ad6692d1c4e2cd8",
+      "content": {
+        "primary_entity": "accecca",
+        "keyword1": "accecca",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_DESCRIPTION": "，accecca 面向需要稳定海外网络连接的用户，提供基础版、旗舰版和团队版三档套餐。基础版每月 100GB 流量，适合轻度浏览；旗舰版每月 300GB，支持 5 台设备，并带 IPLC 专线游戏加速优化；团队版每月 1000GB，支持 20 台设备，适合小团队协作。按年付可节省两个月费用，选择时先估算常用设备数量和每月流量需求，再对应订阅周期。",
+          "AI_HERO_SUBTITLE": "多套餐覆盖日常与团队加速",
+          "AI_HERO_INTRO": "accecca 提供按月或按年订阅的海外加速服务，三档套餐分别对应不同流量和设备数量。基础版满足日常浏览，旗舰版增加 IPLC 专线，团队版支持多人多设备同时在线。",
+          "AI_VISUAL_TITLE": "accecca 套餐速览",
+          "AI_HIGHLIGHT_1": "三档流量从 100GB 到 1000GB",
+          "AI_HIGHLIGHT_2": "设备数 3 台到 20 台可选",
+          "AI_HIGHLIGHT_3": "按年付优惠两个月费用",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURES_INTRO": "从设备数量、流量消耗和线路偏好三个角度判断适合的档位。",
+          "AI_FEATURE_TITLE_1": "按设备数选档",
+          "AI_FEATURE_TEXT_1": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台，按常用设备数量匹配。",
+          "AI_FEATURE_TITLE_2": "按流量定周期",
+          "AI_FEATURE_TEXT_2": "每月 100GB 适合轻度使用，300GB 覆盖流媒体，1000GB 适合多设备共享。",
+          "AI_FEATURE_TITLE_3": "按线路需求选",
+          "AI_FEATURE_TEXT_3": "旗舰版含 IPLC 专线，适合游戏加速；团队版提供 VIP 高带宽节点。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLIENTS_INTRO": "accecca 支持在常见系统上通过客户端或订阅导入方式使用，请按设备系统选择对应客户端。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版 ¥15/月，旗舰版 ¥35/月，团队版 ¥85/月；按年付分别为 ¥150、¥350、¥850，相当于节省两个月。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_GUIDE_INTRO": "从选套餐到配置订阅，按步骤完成即可开始使用 accecca。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TEXT_1": "根据设备数量和月流量需求，在基础版、旗舰版、团队版中选定一档并完成订阅。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认设备系统版本和客户端兼容性，旗舰版还包含专线节点，可按需选择。",
+          "AI_STEP_TITLE_3": "依客户端文档配置订阅",
+          "AI_STEP_TEXT_3": "在所用客户端中导入订阅信息，按客户端使用说明完成配置并测试连接。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "accecca 套餐可以中途更换吗？",
+          "AI_FAQ_ANSWER_1": "通常可按需求在计费周期结束后更换套餐，具体可在订阅管理中查看。不同档位流量和设备数不同，升级可补齐差额。",
+          "AI_FAQ_QUESTION_2": "旗舰版和团队版主要区别是什么？",
+          "AI_FAQ_ANSWER_2": "旗舰版每月 300GB、5 台设备，含 IPLC 专线；团队版每月 1000GB、20 台设备，提供 VIP 高带宽节点和企业定制路由。",
+          "AI_FAQ_QUESTION_3": "按年付和按月付价格差多少？",
+          "AI_FAQ_ANSWER_3": "基础版年付 ¥150 比月付省 ¥30，旗舰版年付 ¥350 省 ¥70，团队版年付 ¥850 省 ¥170，相当于两个月费用。",
+          "AI_FAQ_QUESTION_4": "一个订阅能同时在几台设备上使用？",
+          "AI_FAQ_ANSWER_4": "基础版 3 台，旗舰版 5 台，团队版 20 台。超出数量会导致连接被拒绝，建议按实际设备数选择档位。",
+          "AI_FAQ_QUESTION_5": "支持哪些客户端导入订阅？",
+          "AI_FAQ_ANSWER_5": "accecca 提供订阅信息，可在主流系统客户端中导入。具体客户端名称和导入步骤请参考所选客户端的说明文档。",
+          "AI_CLOSING_TITLE": "选对套餐，加速更顺",
+          "AI_CLOSING_TEXT": "按设备与流量需求选好档位，导入订阅即可开始使用 accecca。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "abnzu.cn",
+    "host": "abnzu.cn"
+  },
+  "file_hashes": {
+    "index.html": "eb2c2956cfb0025191225f9ca252382f787492e53aab6cd958fb92ca909fe218",
+    "sitemap.xml": "4810531033b3b160b77391ef2a17dfa6b70747e8ff6bc0f44522f25c1340682e",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "fcfbeed44a278b428e2ee77e5a50d585b9127a963c32f1e533387070800ec855",
+    "robots.txt": "e068ef7f2c8e003bcf76b5aa01db250ca02918e2077e2a9f2cfc546a6691b773",
+    "4f73ad3d8b111347d2897f0163b45426.txt": "546390ed95588cf6a4869c3f9dc57b1b2b62c2e6b5140cbbfcf7928215b42bb8"
+  },
+  "revision": "8e99dd837e78fb991b54202d4d2502c302a8e3b0f98489ee6c804bab69020d45"
+}
